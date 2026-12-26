@@ -1,0 +1,12 @@
+[project]
+name = "engineering-project"
+version = "0.1.0"
+description = "Engineering project started from project-template"
+requires-python = ">=3.13"
+dependencies = [
+    "jupyterlab",
+    "matplotlib",
+    "numpy",
+    "pandas<3",
+    "scipy",
+]

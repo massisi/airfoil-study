@@ -1,0 +1,20 @@
+# Files Git should leave out of the history
+
+# Python: rebuilt by "uv sync"
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Backup and lock files from CAD and Office
+*.bak
+*.FCStd1
+*.FCBak
+~$*
+
+# Windows and Mac clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Passwords and keys
+.env
