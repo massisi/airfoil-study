@@ -1,6 +1,6 @@
-# Project name
+# Airfoil analysis study
 
-**Goal:** what this project does, in one sentence.
+**Goal:** Compute real airfoils and compare them against published low-speed data.
 
 **Headline result:** the one number that sums it up, with its unit and uncertainty.
 
@@ -10,16 +10,17 @@ The full story is in the [one-page report](docs/report.md).
 
 ## Plan
 
-- **Smallest version that counts as done:**
-- **Checked against:** the known result or measurement I will compare with
-- **Limits:** € and hours
+- **Smallest version that counts as done:** Completion of the milestones
+- **Checked against:** UIUC test data - Volume 2 for NACA 2414 and S1223, Volume 3 for the other three.
+- **Limits:** €0 and no time limit (working when possible)
 
 Milestones:
 
-- [ ] First milestone
-- [ ] Second milestone
-- [ ] Third milestone
-- [ ] Fourth milestone
+- [ ] Read about Reynolds number, lift and drag coefficients, and stall
+- [ ] Install XFLR5 and reproduce a simple NACA 4-digit polar
+- [ ] Run 5 airfoils at 3 Reynolds numbers; plot Cl, Cd, Cm and Cl/Cd
+- [ ] Overlay published UIUC wind-tunnel data and quantify the differences
+- [ ] Summary
 
 ## What is where
 
