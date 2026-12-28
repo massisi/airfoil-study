@@ -26,7 +26,6 @@ Milestones:
 
 | Folder | Contents |
 |---|---|
-| `foil_shapes` | Non-NACA foil shapes for XFLR5  |
 | `code` | Python scripts and notebooks |
 | `data` | Measurements and downloaded data |
 | `docs` | The report, notes and photos |
@@ -41,3 +40,6 @@ uv sync
 uv run python -m jupyterlab
 ```
 Open code/airfoil_plots.ipynb and click Run > Run All Cells. The first run needs internet to download the UIUC data.
+
+## Credits
+The files in data/published are © UIUC Applied Aerodynamics Group and are shared under the license in that folder.
